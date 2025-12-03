@@ -1,0 +1,60 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+main {
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+#section1 {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 100%;
+}
+
+#section2 {
+  background-color: rgba(0, 0, 255, 0.394);
+  flex: 75%;
+  min-height: 70%;
+
+}
+
+#section3 {
+    background-color: rgba(0, 0, 255, 0.657);
+    flex: 25%;
+}
+
+#box1 {
+  background-color: rgba(128, 0, 128, 0.247);
+  flex: 60%;
+}
+
+#box2 {
+  background-color: rgba(128, 0, 128, 0.651);
+  flex: 40%;
+}
+
+#box3 {
+  background-color: blueviolet;
+  flex: 100%;
+}
+
+/*  Mobile Styling --------------------------------------- */
+
+@media screen and (max-width: 600px) {
+    #section2, #section3, #box1, #box2 {
+        flex: 100%;
+    }
+}

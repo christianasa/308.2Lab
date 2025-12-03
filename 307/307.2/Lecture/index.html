@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Internal Styling - middle precedence -->
+    <style>
+        body {
+            text-align: center;
+        }
+
+        h1 {
+            background-color: rgba(67, 208, 212, 0.705);
+        }
+
+        p {
+            background-color: rgba(63, 61, 61, 0.425);
+            color: blue;
+        }
+    </style>
+    <!-- Linking the external stylesheet -->
+    <link rel="stylesheet" href="./styles/style.css">
+    <style>
+        2:59
+
+        /* External Stylesheet has the lowest precedence */
+        body {
+            background-color: rgba(0, 128, 0, 0.505);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Inline Styling - Highest precedence -->
+    <h1 style="color: blue">Dylans Application</h1>
+    <p style="color: red;">Red Paragraph</p>
+
+</body>
+
+</html>
